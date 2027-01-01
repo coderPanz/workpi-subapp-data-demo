@@ -9,9 +9,7 @@ let editing
 let busy = false
 
 async function call(method, input = {}) {
-  const response = await window.piSubapp.service.call(method, input)
-  if (!response.ok) throw new Error(response.message)
-  return response.value
+  return await window.piSubapp.service.call(method, input)
 }
 function reset() {
   editing = undefined

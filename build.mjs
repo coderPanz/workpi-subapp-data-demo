@@ -1,7 +1,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 
-const versions = { '1.0.0': 1, '1.1.0': 1, '2.0.0': 2, '3.0.0': 3 }
-const version = process.argv[2] ?? '1.0.0'
+const versions = { '1.0.1': 1, '1.1.1': 1, '2.0.1': 2, '3.0.1': 3 }
+const version = process.argv[2] ?? '1.0.1'
 const schema = versions[version]
 if (!schema) throw new Error('Unknown release version')
 const packageId = 'workpi-subapp-data-demo'
