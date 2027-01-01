@@ -1,0 +1,7 @@
+{
+  "name": "workpi-subapp-data-demo",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "build": "node build.mjs" }
+}

@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数据恢复 Demo</title><link rel="stylesheet" href="./notes.css"><script src="./notes.js" defer></script></head>
+<body><main>
+  <header><p class="label">WORKPI SUBAPP</p><h1>数据恢复 Demo</h1><p class="muted">v__APP_VERSION__ · Schema __SCHEMA__ · 数据通过 WorkPi SDK 保存</p></header>
+  <form id="editor">
+    <label for="note-title">标题</label><input id="note-title" maxlength="100" required>
+    <label for="note-body">内容</label><textarea id="note-body" maxlength="1000" rows="3" required></textarea>
+    <div class="actions"><button type="submit" id="save">添加记录</button><button type="button" id="cancel" hidden>取消编辑</button></div>
+  </form>
+  <section aria-labelledby="notes-title"><h2 id="notes-title">笔记 <span id="count"></span></h2><p role="status" id="status"></p><ul id="notes"></ul></section>
+</main></body></html>

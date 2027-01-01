@@ -1,0 +1,16 @@
+:root { color-scheme: light dark; font: 15px/1.55 system-ui, sans-serif; }
+body { margin: 0; }
+main { max-width: 48rem; margin: auto; padding: 2.5rem 1.5rem; }
+h1, h2, p { margin: 0 0 .6rem; }
+header { margin-bottom: 1.5rem; }
+.label { font-size: .75rem; font-weight: 650; letter-spacing: .12em; }
+.muted, #count, #status { opacity: .7; }
+form, li { border: 1px solid color-mix(in srgb, currentColor 20%, transparent); border-radius: 1rem; padding: 1rem; }
+form { display: grid; gap: .5rem; margin-bottom: 1.5rem; }
+input, textarea, button { font: inherit; padding: .45rem .7rem; border: 1px solid GrayText; border-radius: .5rem; }
+textarea { resize: vertical; }
+button { cursor: pointer; }
+button[type=submit] { background: #263e72; color: white; border-color: #263e72; }
+.actions { display: flex; gap: .5rem; }
+ul { list-style: none; padding: 0; display: grid; gap: .65rem; }
+li p { white-space: pre-wrap; overflow-wrap: anywhere; }
